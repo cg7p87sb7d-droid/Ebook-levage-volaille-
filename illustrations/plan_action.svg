@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 600 340" role="img" aria-labelledby="title">
+<title id="title">Plan d’action sur 90 jours</title>
+<rect x="0" y="0" width="600" height="340" fill="#F8F5EE"/>
+<ellipse cx="510.00" cy="62.00" rx="72.00" ry="72.00" fill="#4CCE96"/>
+<ellipse cx="72.00" cy="292.00" rx="110.00" ry="42.00" fill="#EEE7DA"/>
+<polygon points="265.36,68.00 549.42,232.00 317.32,366.00 33.26,202.00" fill="#E9E2D5" stroke-linejoin="round"/>
+<polygon points="196.08,120.00 248.04,150.00 196.08,180.00 144.12,150.00" fill="#D8D1C4" stroke-linejoin="round"/>
+<polygon points="248.04,142.00 196.08,172.00 196.08,152.00 248.04,122.00" fill="#678F77" stroke="#4F6D5B" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="144.12,142.00 196.08,172.00 196.08,152.00 144.12,122.00" fill="#7BAB8E" stroke="#597B66" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="196.08,92.00 248.04,122.00 196.08,152.00 144.12,122.00" fill="#A0DFB9" stroke="#678F77" stroke-width="1" stroke-linejoin="round"/>
+<text x="196.076952" y="118.0" fill="#123C32" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle">1</text>
+<polygon points="291.34,175.00 343.30,205.00 291.34,235.00 239.38,205.00" fill="#D8D1C4" stroke-linejoin="round"/>
+<polygon points="343.30,197.00 291.34,227.00 291.34,191.00 343.30,161.00" fill="#A78435" stroke="#806529" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="239.38,197.00 291.34,227.00 291.34,191.00 239.38,161.00" fill="#C89E40" stroke="#90722E" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="291.34,131.00 343.30,161.00 291.34,191.00 239.38,161.00" fill="#FFCE53" stroke="#A78435" stroke-width="1" stroke-linejoin="round"/>
+<text x="291.339746" y="157.0" fill="#123C32" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle">2</text>
+<polygon points="386.60,230.00 438.56,260.00 386.60,290.00 334.64,260.00" fill="#D8D1C4" stroke-linejoin="round"/>
+<polygon points="438.56,252.00 386.60,282.00 386.60,230.00 438.56,200.00" fill="#9C644C" stroke="#774C3A" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="334.64,252.00 386.60,282.00 386.60,230.00 334.64,200.00" fill="#BB785B" stroke="#875642" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="386.60,170.00 438.56,200.00 386.60,230.00 334.64,200.00" fill="#F39C77" stroke="#9C644C" stroke-width="1" stroke-linejoin="round"/>
+<text x="386.60254" y="196.0" fill="#123C32" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle">3</text>
+</svg>
