@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 600 340" role="img" aria-labelledby="title">
+<title id="title">Chapitre 09 — Tenir les registres et piloter les indicateurs</title>
+<rect x="0" y="0" width="600" height="340" fill="#F8F5EE"/>
+<ellipse cx="510.00" cy="62.00" rx="72.00" ry="72.00" fill="#4CCE96"/>
+<ellipse cx="72.00" cy="292.00" rx="110.00" ry="42.00" fill="#EEE7DA"/>
+<polygon points="265.36,68.00 549.42,232.00 317.32,366.00 33.26,202.00" fill="#E9E2D5" stroke-linejoin="round"/>
+<polygon points="242.84,117.00 343.30,175.00 274.02,215.00 173.56,157.00" fill="#D8D1C4" stroke-linejoin="round"/>
+<polygon points="343.30,143.00 274.02,183.00 274.02,175.00 343.30,135.00" fill="#23312C" stroke="#1B2522" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="173.56,125.00 274.02,183.00 274.02,175.00 173.56,117.00" fill="#2A3A34" stroke="#1E2A26" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="242.84,77.00 343.30,135.00 274.02,175.00 173.56,117.00" fill="#374C44" stroke="#23312C" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="242.84,84.60 329.44,134.60 274.02,166.60 187.42,116.60" fill="#DDF2EC" stroke="#1F5B49" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="211.67,114.00 225.52,122.00 239.38,114.00 225.52,106.00" fill="#2E7D5B" stroke-linejoin="round"/>
+<polygon points="234.18,127.00 248.04,135.00 274.02,120.00 260.16,112.00" fill="#2E7D5B" stroke-linejoin="round"/>
+<polygon points="256.70,140.00 270.56,148.00 310.39,125.00 296.54,117.00" fill="#2E7D5B" stroke-linejoin="round"/>
+<polygon points="473.21,252.00 412.58,287.00 412.58,279.00 473.21,244.00" fill="#9C9282" stroke="#777064" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="300.00,222.00 412.58,287.00 412.58,279.00 300.00,214.00" fill="#BBAF9C" stroke="#877E70" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="360.62,179.00 473.21,244.00 412.58,279.00 300.00,214.00" fill="#F3E3CB" stroke="#9C9282" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="379.67,200.00 345.03,220.00 345.03,192.00 379.67,172.00" fill="#1C4C37" stroke="#153A2A" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="325.98,209.00 345.03,220.00 345.03,192.00 325.98,181.00" fill="#225B42" stroke="#184230" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="360.62,161.00 379.67,172.00 345.03,192.00 325.98,181.00" fill="#2C7756" stroke="#1C4C37" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="410.85,218.00 376.21,238.00 376.21,190.00 410.85,170.00" fill="#20573F" stroke="#194330" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="357.16,227.00 376.21,238.00 376.21,190.00 357.16,179.00" fill="#27684C" stroke="#1C4B37" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="391.80,159.00 410.85,170.00 376.21,190.00 357.16,179.00" fill="#328863" stroke="#20573F" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="442.03,236.00 407.39,256.00 407.39,184.00 442.03,164.00" fill="#246247" stroke="#1C4B36" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="388.33,245.00 407.39,256.00 407.39,184.00 388.33,173.00" fill="#2B7555" stroke="#1F543D" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="422.98,153.00 442.03,164.00 407.39,184.00 388.33,173.00" fill="#38986F" stroke="#246247" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="473.21,254.00 438.56,274.00 438.56,178.00 473.21,158.00" fill="#286D4F" stroke="#1F533D" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="419.51,263.00 438.56,274.00 438.56,178.00 419.51,167.00" fill="#30825F" stroke="#235E44" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="454.15,147.00 473.21,158.00 438.56,178.00 419.51,167.00" fill="#3FA97B" stroke="#286D4F" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="204.74,215.00 277.48,257.00 228.99,285.00 156.24,243.00" fill="#D8D1C4" stroke-linejoin="round"/>
+<polygon points="277.48,249.00 228.99,277.00 228.99,267.00 277.48,239.00" fill="#9C814E" stroke="#77623B" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="156.24,235.00 228.99,277.00 228.99,267.00 156.24,225.00" fill="#BB9A5D" stroke="#876F43" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="204.74,197.00 277.48,239.00 228.99,267.00 156.24,225.00" fill="#F3C879" stroke="#9C814E" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="372.75,294.00 366.55,296.60 359.26,297.97 351.59,297.97 344.31,296.60 338.11,294.00 333.60,290.42 331.23,286.21 331.23,281.79 333.60,277.58 338.11,274.00 344.31,271.40 351.59,270.03 359.26,270.03 366.55,271.40 372.75,274.00 377.25,277.58 379.62,281.79 379.62,286.21 377.25,290.42" fill="#806529" stroke-linejoin="round"/>
+<polygon points="372.75,294.00 366.55,296.60 366.55,289.60 372.75,287.00" fill="#D0A542" stroke-linejoin="round"/>
+<polygon points="366.55,296.60 359.26,297.97 359.26,290.97 366.55,289.60" fill="#CEA342" stroke-linejoin="round"/>
+<polygon points="359.26,297.97 351.59,297.97 351.59,290.97 359.26,290.97" fill="#C9A040" stroke-linejoin="round"/>
+<polygon points="351.59,297.97 344.31,296.60 344.31,289.60 351.59,290.97" fill="#C39B3E" stroke-linejoin="round"/>
+<polygon points="344.31,296.60 338.11,294.00 338.11,287.00 344.31,289.60" fill="#BB953C" stroke-linejoin="round"/>
+<polygon points="338.11,294.00 333.60,290.42 333.60,283.42 338.11,287.00" fill="#B38E39" stroke-linejoin="round"/>
+<polygon points="333.60,290.42 331.23,286.21 331.23,279.21 333.60,283.42" fill="#AC8837" stroke-linejoin="round"/>
+<polygon points="331.23,286.21 331.23,281.79 331.23,274.79 331.23,279.21" fill="#A58335" stroke-linejoin="round"/>
+<polygon points="379.62,281.79 379.62,286.21 379.62,279.21 379.62,274.79" fill="#C9A040" stroke-linejoin="round"/>
+<polygon points="379.62,286.21 377.25,290.42 377.25,283.42 379.62,279.21" fill="#CEA342" stroke-linejoin="round"/>
+<polygon points="377.25,290.42 372.75,294.00 372.75,287.00 377.25,283.42" fill="#D0A542" stroke-linejoin="round"/>
+<polygon points="372.75,287.00 366.55,289.60 359.26,290.97 351.59,290.97 344.31,289.60 338.11,287.00 333.60,283.42 331.23,279.21 331.23,274.79 333.60,270.58 338.11,267.00 344.31,264.40 351.59,263.03 359.26,263.03 366.55,264.40 372.75,267.00 377.25,270.58 379.62,274.79 379.62,279.21 377.25,283.42" fill="#FFD455" stroke="#B5903A" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="372.75,286.00 366.55,288.60 359.26,289.97 351.59,289.97 344.31,288.60 338.11,286.00 333.60,282.42 331.23,278.21 331.23,273.79 333.60,269.58 338.11,266.00 344.31,263.40 351.59,262.03 359.26,262.03 366.55,263.40 372.75,266.00 377.25,269.58 379.62,273.79 379.62,278.21 377.25,282.42" fill="#806529" stroke-linejoin="round"/>
+<polygon points="372.75,286.00 366.55,288.60 366.55,281.60 372.75,279.00" fill="#D0A542" stroke-linejoin="round"/>
+<polygon points="366.55,288.60 359.26,289.97 359.26,282.97 366.55,281.60" fill="#CEA342" stroke-linejoin="round"/>
+<polygon points="359.26,289.97 351.59,289.97 351.59,282.97 359.26,282.97" fill="#C9A040" stroke-linejoin="round"/>
+<polygon points="351.59,289.97 344.31,288.60 344.31,281.60 351.59,282.97" fill="#C39B3E" stroke-linejoin="round"/>
+<polygon points="344.31,288.60 338.11,286.00 338.11,279.00 344.31,281.60" fill="#BB953C" stroke-linejoin="round"/>
+<polygon points="338.11,286.00 333.60,282.42 333.60,275.42 338.11,279.00" fill="#B38E39" stroke-linejoin="round"/>
+<polygon points="333.60,282.42 331.23,278.21 331.23,271.21 333.60,275.42" fill="#AC8837" stroke-linejoin="round"/>
+<polygon points="331.23,278.21 331.23,273.79 331.23,266.79 331.23,271.21" fill="#A58335" stroke-linejoin="round"/>
+<polygon points="379.62,273.79 379.62,278.21 379.62,271.21 379.62,266.79" fill="#C9A040" stroke-linejoin="round"/>
+<polygon points="379.62,278.21 377.25,282.42 377.25,275.42 379.62,271.21" fill="#CEA342" stroke-linejoin="round"/>
+<polygon points="377.25,282.42 372.75,286.00 372.75,279.00 377.25,275.42" fill="#D0A542" stroke-linejoin="round"/>
+<polygon points="372.75,279.00 366.55,281.60 359.26,282.97 351.59,282.97 344.31,281.60 338.11,279.00 333.60,275.42 331.23,271.21 331.23,266.79 333.60,262.58 338.11,259.00 344.31,256.40 351.59,255.03 359.26,255.03 366.55,256.40 372.75,259.00 377.25,262.58 379.62,266.79 379.62,271.21 377.25,275.42" fill="#FFD455" stroke="#B5903A" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="372.75,278.00 366.55,280.60 359.26,281.97 351.59,281.97 344.31,280.60 338.11,278.00 333.60,274.42 331.23,270.21 331.23,265.79 333.60,261.58 338.11,258.00 344.31,255.40 351.59,254.03 359.26,254.03 366.55,255.40 372.75,258.00 377.25,261.58 379.62,265.79 379.62,270.21 377.25,274.42" fill="#806529" stroke-linejoin="round"/>
+<polygon points="372.75,278.00 366.55,280.60 366.55,273.60 372.75,271.00" fill="#D0A542" stroke-linejoin="round"/>
+<polygon points="366.55,280.60 359.26,281.97 359.26,274.97 366.55,273.60" fill="#CEA342" stroke-linejoin="round"/>
+<polygon points="359.26,281.97 351.59,281.97 351.59,274.97 359.26,274.97" fill="#C9A040" stroke-linejoin="round"/>
+<polygon points="351.59,281.97 344.31,280.60 344.31,273.60 351.59,274.97" fill="#C39B3E" stroke-linejoin="round"/>
+<polygon points="344.31,280.60 338.11,278.00 338.11,271.00 344.31,273.60" fill="#BB953C" stroke-linejoin="round"/>
+<polygon points="338.11,278.00 333.60,274.42 333.60,267.42 338.11,271.00" fill="#B38E39" stroke-linejoin="round"/>
+<polygon points="333.60,274.42 331.23,270.21 331.23,263.21 333.60,267.42" fill="#AC8837" stroke-linejoin="round"/>
+<polygon points="331.23,270.21 331.23,265.79 331.23,258.79 331.23,263.21" fill="#A58335" stroke-linejoin="round"/>
+<polygon points="379.62,265.79 379.62,270.21 379.62,263.21 379.62,258.79" fill="#C9A040" stroke-linejoin="round"/>
+<polygon points="379.62,270.21 377.25,274.42 377.25,267.42 379.62,263.21" fill="#CEA342" stroke-linejoin="round"/>
+<polygon points="377.25,274.42 372.75,278.00 372.75,271.00 377.25,267.42" fill="#D0A542" stroke-linejoin="round"/>
+<polygon points="372.75,271.00 366.55,273.60 359.26,274.97 351.59,274.97 344.31,273.60 338.11,271.00 333.60,267.42 331.23,263.21 331.23,258.79 333.60,254.58 338.11,251.00 344.31,248.40 351.59,247.03 359.26,247.03 366.55,248.40 372.75,251.00 377.25,254.58 379.62,258.79 379.62,263.21 377.25,267.42" fill="#FFD455" stroke="#B5903A" stroke-width="1" stroke-linejoin="round"/>
+</svg>
